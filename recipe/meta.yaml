@@ -3,7 +3,7 @@
 
 package:
   name: r-profmem
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 16efc5f13f4b78919c9d51c07acf62c051e0e3830ae3cc32c596f8daf569c3cb
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
